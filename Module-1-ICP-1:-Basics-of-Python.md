@@ -81,9 +81,31 @@ Here are the important differences between Python 2.x and Python 3.x with exampl
 
 ### 2. Write a python program for the following:
 
-Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant           string and print it.
+ – Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant           string and print it.
+
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-1/SourceCode/task2a.py)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-1/Documentation/task2a.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-1/Documentation/task2a-run1.png)
+
+ – Take two numbers from user and perform arithmetic operations on them.
+
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-1/SourceCode/task2b.py)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-1/Documentation/task2b.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-1/Documentation/task2b-run1.png)
+
 
 ### 3.  Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex
+
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-1/SourceCode/task3.py)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-1/Documentation/task3.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-1/Documentation/task3-run.png)
+
 
 # References
 https://www.slideshare.net/nowells/introduction-to-python-5182313
