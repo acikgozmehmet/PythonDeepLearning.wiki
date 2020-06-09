@@ -47,6 +47,34 @@ General Information:
 
 # In Class Programming
 ### 1. State differences between Python 2 and Python 3 version. 
+* Python 3 is getting more popular because of the following improvements:
+* Python is not traditionally a typed language, but Python v3.5 supports typing, which removes development conflicts when working new pieces of code.
+* Each newer version of Python continues to get faster runtime. Meanwhile, nobody’s currently working to make Python 2.7 work faster.
+* Community support is better with Python 3.
+
+
+Here are the important differences between Python 2.x and Python 3.x with examples
+* Division operator
+  If we are porting our code or executing python 3.x code in python 2.x, it can be dangerous if integer division changes go unnoticed (since it doesn’t raise any error). It is preferred to use the floating value (like 7.0/5 or 7/5.0) to get the expected result when porting our code.
+
+* print function
+  This is the most well-known change. In this, the print keyword in Python 2.x is replaced by the print() function in Python 3.x. However, parentheses work in Python 2 if a space is added after print keyword because the interpreter evaluates it as an expression.
+
+* Unicode
+  In Python 2, implicit str type is ASCII. But in Python 3.x implicit str type is Unicode.
+
+* xrange
+  xrange() of Python 2.x doesn’t exist in Python 3.x. In Python 2.x, range returns a list i.e. range(3) returns [0, 1, 2] while xrange returns a xrange object i. e., xrange(3) returns iterator object which work similar to Java iterator and generates number when needed.
+
+* Error Handling
+  There is a small change in error handling in both versions. In python 3.x, ‘as’ keyword is required.
+
+* _future_ module
+  This is basically not a difference between the two versions, but a useful thing to mention here. The idea of __future__ module is to help migrate to Python 3.x.
+
+  If we are planning to have Python 3.x support in our 2.x code, we can use _future_ imports in our code.
+
+  For example, in the Python 2.x code below, we use Python 3.x’s integer division behavior using the __future__ module.
 
 ### 2. Write a python program for the following:
 
@@ -64,3 +92,5 @@ https://github.com/galactocalypse/python
 http://www.cse.msu.edu/~cse231/PracticeOfComputingUsingPython/
 
 https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-189-a-gentle-introduction-to-programming-using-python-january-iap-2011/download-course-materials/
+
+https://www.geeksforgeeks.org/important-differences-between-python-2-x-and-python-3-x-with-examples/
