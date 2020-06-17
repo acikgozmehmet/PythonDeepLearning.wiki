@@ -26,7 +26,7 @@ The following topics are covered.
 • Create a Fulltime Employee class and it should inherit the properties of Employee class
 • Create the instances of Fulltime Employee class and Employee class and call their member functions.
 
-[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-2/SourceCode/task1.py)
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-3/SourceCode/task1.py)
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-2/Documentation/task1.png)
 
@@ -39,7 +39,7 @@ https://en.wikipedia.org/wiki/Deep_learning
 • Iterate over each tag(above) then return the link using attribute "href" using get
 • Save all the links in the file
 
-[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-2/SourceCode/task1.py)
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-3/SourceCode/task2.py)
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-2/Documentation/task1.png)
 
@@ -50,6 +50,17 @@ Then reshape the array to 3 by 5
 Then replace the max in each row by 0
 (you can NOT implement it via for loop. You need to use np.where, reshape)
 
-[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-2/SourceCode/task1.py)
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-3/SourceCode/task3.py)
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-2/Documentation/task1.png)
+
+# References
+https://github.com/saria85/PythonProgramming-summer2017
+
+https://beautiful-soup-4.readthedocs.io/en/latest/
+
+http://www.w3resource.com/pythonexercises/https://www.slideshare.net/milkers/beautiful-soup?qid=64c9989d-94f7-4811-b3102cd7cfcb272e&v=&b=&from_search=6
+
+https://www.learnpython.org/
+
+
