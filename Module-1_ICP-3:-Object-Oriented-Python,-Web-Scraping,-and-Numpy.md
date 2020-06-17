@@ -44,7 +44,13 @@ https://en.wikipedia.org/wiki/Deep_learning
 
 [Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-3/SourceCode/task2.py)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-2/Documentation/task1.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-3/Documentation/task2_1.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-3/Documentation/task2_2.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-3/Documentation/task2_3.png)
+
 
 ## 3. Numpy
 
@@ -55,7 +61,10 @@ Then replace the max in each row by 0
 
 [Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-3/SourceCode/task3.py)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-2/Documentation/task1.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-3/Documentation/task3_1.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-3/Documentation/task3_2.png)
+
 
 # References
 https://github.com/saria85/PythonProgramming-summer2017
