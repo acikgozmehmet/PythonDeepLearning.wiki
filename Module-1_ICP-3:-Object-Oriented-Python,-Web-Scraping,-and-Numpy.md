@@ -28,7 +28,10 @@ The following topics are covered.
 
 [Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-3/SourceCode/task1.py)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-2/Documentation/task1.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-3/Documentation/task1_1.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-3/Documentation/task1_2.png)
+
 
 ## 2. Web scraping
 
