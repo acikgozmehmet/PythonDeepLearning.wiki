@@ -8,8 +8,11 @@ The following topics are covered.
 
 # Overview
 a. Machine Learning algorithms 
+
 b. Classification algorithm
+
 c. Scikit learn
+
 d. Advanced concept related to machine learning algorithm like overfitting, underfitting, cross validation, evaluation for clustering methods
 
 # In Class Programming
