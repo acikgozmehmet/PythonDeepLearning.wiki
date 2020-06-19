@@ -56,6 +56,7 @@ When we see the correlation between gender and survival, there is a significant 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-4/Documentation/Task3_2.png)
 
 **Which algorithm you got better accuracy? Can you justify why?**
+
 When we check out the accuracy rates of the algorithms, we see that Naïve Bayes algorithms has higher accuracy than Linear SVM. This is normal,because of the nature of algorithms and the data we have. The results also depend on number of the data set available used in the modelling (totally 224, training set 149, test set 65) and number of the classes (0,1,2,3,4,5,6,7).  
 
 # References
