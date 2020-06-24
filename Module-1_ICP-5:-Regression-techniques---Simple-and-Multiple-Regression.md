@@ -44,6 +44,7 @@ Evaluate the model using RMSE and R2 score.
 
 
 ** You need to delete the null values in the data set
+
 ** You need to find the top 3 most correlated features to the target label(quality)
 
 
