@@ -51,6 +51,9 @@ b. Multiple Regression algorithm
 
 [Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/SourceCode/task2.py)
 
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/Documentation/task2.png)
+
+
 ** You need to delete the null values in the data set
 
    When we check the data, it seems that there is no missing data.  Please check the following table for details:
@@ -62,25 +65,15 @@ b. Multiple Regression algorithm
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/Documentation/task2_top3.png)
 
-
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/Documentation/task2.png)
-
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/Documentation/task2_1.png)
 
-
 #### Evaluate the model using RMSE and R2 score.
+
 
    R-squared (R2) value is a measure of how close the data are to the fitted regression line. In general, a higher r-squared value means a better fit.
 For our case, it is 0.2864 which is closer to zero. That is why, we can conclude that the data does not fit the model.
 
    The RMSE measures the distance between our predicted values and actual values. It is basically calculated with the residuals (observed-predcited). That is why; The smaller it is, the better the data fits to the model.  For our case, it is 0.1299 which is bigger than expected. We can conclude that the data does not fit the model as expected.
-
-
-
-
-
-
-
 
 
 # References
