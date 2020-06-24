@@ -20,7 +20,7 @@ b. Multiple Regression algorithm
 
 [Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-4/SourceCode/task1.py)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-4/Documentation/Task1_1.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/Documentation/Task1.png)
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-4/Documentation/Task1_2.png)
 
