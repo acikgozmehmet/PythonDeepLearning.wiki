@@ -52,9 +52,9 @@ Evaluate the model using RMSE and R2 score.
 
 [Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/SourceCode/task2.py)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/Documentation/task2_1.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/Documentation/task2.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/Documentation/task2_2.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/Documentation/task2_1.png)
 
 
 
