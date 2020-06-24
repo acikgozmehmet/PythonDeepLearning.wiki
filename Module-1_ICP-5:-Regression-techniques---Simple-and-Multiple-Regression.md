@@ -24,11 +24,22 @@ b. Multiple Regression algorithm
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/Documentation/task1_2.png)
 
+
+#### Here are the histograms of the feature and target values. It will give us an opinion about the distribution they have and possible outliers.
+
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/Documentation/hist_GarageSale.png)
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/Documentation/hist_SalePice.png)
 
- * for this task you need to plot GaurageArea field and SalePrice in scatter plot, then check which numbers are anomalies. 
+ * for this task you need to plot GarageArea field and SalePrice in scatter plot, then check which numbers are anomalies. 
+
+#### The data greater than 1200 and at 0 in the "GaragaArea" axis seem to be outliers. That is why, it is good to remove them with the following command
+
+    mask = (df['GarageArea'] <=1200) & (df['GarageArea'] > 0)
+    df = df[mask]
+
+
+####  Here are the scatter plots before and after the removal of the outliers.
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/Documentation/GarageAreaVsSalePrice_WithOutliers.png)
 
