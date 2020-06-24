@@ -73,7 +73,8 @@ b. Multiple Regression algorithm
    R-squared (R2) value is a measure of how close the data are to the fitted regression line. In general, a higher r-squared value means a better fit.
 For our case, it is 0.2864 which is closer to zero. That is why, we can conclude that the data does not fit the model.
 
-   The RMSE measures the distance between our predicted values and actual values. It is basically calculated with the residuals (observed-predcited). That is why; The smaller it is, the better the data fits to the model.  For our case, it is 0.1299 which is bigger than expected. We can conclude that the data does not fit the model as expected.
+   The RMSE measures the distance between our predicted values and actual values. It is basically calculated with the residuals (observed-predcited).
+It gives an idea of how much error the system typically makes in its predictions, with a higher weight for large errors. That is why; The smaller it is, the better the data fits to the model.  For our case, it is 0.1299 which is bigger than expected. We can conclude that the data does not fit the model as expected.
 
 
 # References
