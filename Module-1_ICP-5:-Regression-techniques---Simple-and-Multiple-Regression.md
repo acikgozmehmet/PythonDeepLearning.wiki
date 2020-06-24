@@ -22,23 +22,25 @@ b. Multiple Regression algorithm
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/Documentation/Task1.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-4/Documentation/Task1_2.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/Documentation/hist_GarageSale.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-4/Documentation/Task1_2.png)
-
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-4/Documentation/Task1_2.png)
-
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/Documentation/hist_SalePice.png)
 
  * for this task you need to plot GaurageArea field and SalePrice in scatter plot, then check which numbers are anomalies. 
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/Documentation/GarageAreaVsSalePrice_WithOutliers.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/Documentation/GarageAreaVsSalePrice_Without_Outliers.png)
+
+
 
 ## 2. Create Multiple Regression for the “wine quality” dataset. In this data set “quality” is the target label.
 Evaluate the model using RMSE and R2 score.
 
-[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-4/SourceCode/task2.py)
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/SourceCode/task2.py)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-4/Documentation/Task2_1.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-5/Documentation/Task2.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-4/Documentation/Task2_2.png)
 
 
 ** You need to delete the null values in the data set
