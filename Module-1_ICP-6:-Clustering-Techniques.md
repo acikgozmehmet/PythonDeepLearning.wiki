@@ -68,11 +68,19 @@ We can conclude that K=3 will be a good value for approximation.
 ### a.	You can try different variation like PCA+KMEANS , SCALING+PCA+KMEANS. 
 ### 2.	Visualize the clustering of first bonus question
 
+**SCALING+PCA+KMEANS.**
+
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/Task1_10.png)
+
+**Visualization:**
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/visualization1.png)
 
+**PCA+KMEANS** 
+
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/Task1_11.png)
+
+**Visualization:**
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/visualization2.png)
 
