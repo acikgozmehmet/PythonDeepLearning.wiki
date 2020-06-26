@@ -32,17 +32,46 @@ PCA is mostly used as a tool in exploratory data analysis and for making predict
 
 •	Remove any null values by the mean.
 
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/Task1_3.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/Task1_4.png)
+
 •	Use the elbow method to find a good number of clusters with the KMeans algorithm
 
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/Task1_5.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/pairplot.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/Task1_6.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/elbow.png)
+
 ## 2.	Calculate the silhouette score for the above clustering
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/Task1_7.png)
+
 ## 3.	Try feature scaling to see if it will improve the Silhouette score
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/Task1_8.png)
+
 ## 4.	Apply PCA on the same dataset.
 
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/Task1_9.png)
 
 ## Bonus points
 ### 1.	Apply kmeans algorithm on the PCA result and report your observation if the score improved or not?
 ### a.	You can try different variation like PCA+KMEANS , SCALING+PCA+KMEANS. 
 ### 2.	Visualize the clustering of first bonus question
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/Task1_10.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/visualization1.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/Task1_11.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/visualization2.png)
+
+
 
 
 
