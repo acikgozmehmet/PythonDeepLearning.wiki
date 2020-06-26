@@ -30,20 +30,25 @@ PCA is mostly used as a tool in exploratory data analysis and for making predict
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/Task1_2.png)
 
 
-•	Remove any null values by the mean.
+**•	Remove any null values by the mean.**
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/Task1_3.png)
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/Task1_4.png)
 
-•	Use the elbow method to find a good number of clusters with the KMeans algorithm
+**•	Use the elbow method to find a good number of clusters with the KMeans algorithm**
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/Task1_5.png)
 
+The following pairplot shows in diagonal that the features do not have normal distribution. That is why, silhoutte score is still worse after applying the PCA.
+
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/pairplot.png)
+
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/Task1_6.png)
 
+We can conclude that K=3 will be a good value for approximation. 
+ 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/elbow.png)
 
 ## 2.	Calculate the silhouette score for the above clustering
@@ -72,11 +77,7 @@ PCA is mostly used as a tool in exploratory data analysis and for making predict
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/Documentation/visualization2.png)
 
 
-
-
-
-
-
+We can conclude that the features do not have normal distribution. That is why scaling the features does not help to silhoutte score. We can also try MinMaxScaler to compare the results.
 
 
 # References
