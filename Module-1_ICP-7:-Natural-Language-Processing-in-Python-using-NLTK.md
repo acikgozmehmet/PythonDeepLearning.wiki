@@ -34,8 +34,8 @@ The following topics are covered.
 
 
 ## 2. Extract the following web URL text using BeautifulSoup 
-      https://en.wikipedia.org/wiki/Google
 ## 3. Save it in input.txt
+      https://en.wikipedia.org/wiki/Google
 
 [Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/SourceCode/Task2_3.py)
 
