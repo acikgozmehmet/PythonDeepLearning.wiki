@@ -43,7 +43,6 @@ The following topics are covered.
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/task2_2.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/task2_3.png)
 
 ## 4. Apply the following on the text and show output:
 * a. Tokenization
