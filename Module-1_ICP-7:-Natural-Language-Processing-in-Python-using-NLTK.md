@@ -21,47 +21,48 @@ The following topics are covered.
 
 
 # In Class Programming
+
+
+## 1. Change the classifier in the given code to
+   a. SVM and see how accuracy changes
+   b. change the tfidf vectorizer to use bigram and see how the accuracy changes    TfidfVectorizer(ngram_range=(1,2))
+   c. Set argument stop_words='english' and see how accuracy changes
+
 [Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/SourceCode/Task1.py)
 
-## 1.	Apply K means clustering in this data set provided below:
-
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/Task1_1.png)
-
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/Task1_2.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/task1.png)
 
 
-**•	Remove any null values by the mean.**
+## 2. Extract the following web URL text using BeautifulSoup 
+      https://en.wikipedia.org/wiki/Google
+## 3. Save it in input.txt
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/Task1_3.png)
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/SourceCode/Task2_3.py)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/Task1_4.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/task2_1.png)
 
-**•	Use the elbow method to find a good number of clusters with the KMeans algorithm**
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/task2_2.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/Task1_5.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/task2_3.png)
 
-The following pairplot shows in diagonal that the features do not have normal distribution. That is why, silhoutte score is still worse after applying the PCA.
+## 4. Apply the following on the text and show output:
+* a. Tokenization
+* b. POS
+* c. Stemming
+* d. Lemmatization 
+* e. Trigram
+* f. Named Entity Recognition
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/pairplot.png)
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/SourceCode/Task4.py)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/task3_1.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/task3_2.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/task3_3.png)
 
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/Task1_6.png)
 
-We can conclude that K=3 will be a good value for approximation. 
- 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/elbow.png)
-
-## 2.	Calculate the silhouette score for the above clustering
-
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/Task1_7.png)
-
-## 3.	Try feature scaling to see if it will improve the Silhouette score
-
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/Task1_8.png)
-
-## 4.	Apply PCA on the same dataset.
-
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/Task1_9.png)
 
 # References
 
