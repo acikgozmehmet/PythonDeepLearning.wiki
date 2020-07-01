@@ -21,7 +21,7 @@ The following topics are covered.
 
 
 # In Class Programming
-[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-6/SourceCode/Task1.ipynb)
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/SourceCode/Task1.py)
 
 ## 1.	Apply K means clustering in this data set provided below:
 
