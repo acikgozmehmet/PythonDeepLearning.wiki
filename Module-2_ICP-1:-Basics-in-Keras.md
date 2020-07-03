@@ -42,13 +42,13 @@ In this lesson, we are going to have an introduction to Deep Learning programmin
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2%20-4.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2%20-5.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2%20-%205.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2%20-6.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2%20-%206.png)
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2%20-7.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2%20-8.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2%20-%208.png)
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2%20-9.png)
 
