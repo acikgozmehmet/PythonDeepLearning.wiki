@@ -36,7 +36,7 @@ In this lesson, we are going to have an introduction to Deep Learning programmin
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2-1.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task22.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2-2.png)
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2-3.png)
 
@@ -60,6 +60,14 @@ In this lesson, we are going to have an introduction to Deep Learning programmin
 
 from sklearn.preprocessing import StandardScaler
 sc = StandardScaler()
+
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/SourceCode/Task3.ipynb)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task3-1.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task3-2.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task3-3.png)
 
 
 # References
