@@ -26,6 +26,8 @@ In this lesson, we are going to have an introduction to Deep Learning programmin
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task1.png)
 
+   The accuracy used to be 0.69 with one Dense layer. Now it is increased to 0.73 by adding 2 more Dense layers to the model. 
+
 
 
 ## 2. Change the data source to Breast Cancer dataset * available in the source folder and make required changes
