@@ -36,3 +36,18 @@ from sklearn.preprocessing import StandardScaler
 sc = StandardScaler()
 
 
+# References
+
+* https://www.youtube.com/watch?v=yX8KuPZCAMo
+
+* https://www.linkedin.com/pulse/list-useful-links-videos-slides-articles-deep-farshid-pirahansiah?articleId=6274891035365732352#comments-6274891035365732352&trk=prof-post 
+
+* TensorFlow for Machine Intelligence (TFFMI)
+
+* Hands-On Machine Learning with Scikit-Learn and TensorFlow. Chapter 9:  Up and running with TensorFlow
+
+* Fundamentals of Deep Learning. Chapter 3: Implementing Neural Networks in TensorFlow (FODL)
+
+* Deep Learning with Keras: Implementing deep learning models and neural
+
+
