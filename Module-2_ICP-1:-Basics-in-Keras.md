@@ -22,9 +22,9 @@ In this lesson, we are going to have an introduction to Deep Learning programmin
 ## 1. Use the use case in the class:
    a.	Add more Dense layers to the existing code and check how the accuracy changes.
 
-[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/SourceCode/Task1.py)
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/SourceCode/Task1.py)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/task1.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task1.png)
 
 
 
