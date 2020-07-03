@@ -34,25 +34,25 @@ In this lesson, we are going to have an introduction to Deep Learning programmin
 
 [Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/SourceCode/Task2.ipynb)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -1.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2%20-1.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -2.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2%202.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -3.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2%20-3.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -4.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2%20-4.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -5.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2%20-5.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -6.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2%20-6.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -7.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2%20-7.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -8.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2%20-8.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -9.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2%20-9.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -10.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2%20-10.png)
 
 
 
