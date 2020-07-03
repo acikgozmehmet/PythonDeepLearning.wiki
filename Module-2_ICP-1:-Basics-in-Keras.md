@@ -26,11 +26,35 @@ In this lesson, we are going to have an introduction to Deep Learning programmin
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task1.png)
 
-   The accuracy used to be 0.69 with one Dense layer. Now it is increased to 0.73 by adding 2 more Dense layers to the model. 
+   **The accuracy used to be 0.69 with one Dense layer. Now it is increased to 0.73 by adding 2 more Dense layers to the model.** 
 
 
 
 ## 2. Change the data source to Breast Cancer dataset * available in the source folder and make required changes
+
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/SourceCode/Task2.ipynb)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -1.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -2.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -3.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -4.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -5.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -6.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -7.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -8.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -9.png)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/Documentation/Task2 -10.png)
+
+
 
 ## 3. Normalize the data before feeding the data to the model and check how the normalization change your accuracy
 
