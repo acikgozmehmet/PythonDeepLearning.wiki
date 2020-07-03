@@ -1,0 +1,38 @@
+# Basics in Keras
+
+# Objectives:
+The following topics are covered.
+
+1. What is Deep learning
+2. Application of Deep learning
+3. A brief introduction to how Deep Learning works
+4. Introduction to Keras library
+5. Basic operations in Keras
+6. Use case: diabetes prediction
+
+# Overview
+#### What is Deep Learning?
+Deep Learning is the "set of algorithms in machine learning that attempt to learn in multiple levels, corresponding to different levels of abstraction" (much-debated definition)
+
+#### What is the content of this module?
+In this lesson, we are going to have an introduction to Deep Learning programming on Keras. Before to that, we will introduce some of the applications of the Deep Learning in the area of vision and NLP.
+
+
+# In Class Programming
+## 1. Use the use case in the class:
+   a.	Add more Dense layers to the existing code and check how the accuracy changes.
+
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/SourceCode/Task1.py)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-1_ICP-7/Documentation/task1.png)
+
+
+
+## 2. Change the data source to Breast Cancer dataset * available in the source folder and make required changes
+
+## 3. Normalize the data before feeding the data to the model and check how the normalization change your accuracy
+
+from sklearn.preprocessing import StandardScaler
+sc = StandardScaler()
+
+
