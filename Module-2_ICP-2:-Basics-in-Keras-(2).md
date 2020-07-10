@@ -46,11 +46,11 @@ In this lesson, we are going to have an introduction to Deep Learning programmin
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-2/Documentation/model2.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-2/Documentation/question3.jpg)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-2/Documentation/question3.JPG)
 
 ## 4. Run the same code without scaling the images, how the accuracy changes?
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-2/Documentation/question4.jpg)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-2/Documentation/question4.JPG)
 
 # References
 
