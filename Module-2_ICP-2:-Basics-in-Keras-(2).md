@@ -55,7 +55,7 @@ In this lesson, we are going to have an introduction to Deep Learning programmin
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-2/Documentation/question4.JPG)
 
   When we run the same code without scaling the data (without normalizing the data), it takes relatively longer time for learning and convergence. 
-  So we can say that normalizing the data generally speeds up learning and leads to faster convergence. There can be a slight change in the accuracy as well.
+  So we can say that normalizing the data generally speeds up learning and leads to faster convergence. There is a decrease in the accuracy as well.
 
 # References
 
