@@ -30,7 +30,7 @@ In this lesson, we are going to have an introduction to Deep Learning programmin
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-2/Documentation/model1.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-2/Documentation/question1.jpg)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-2/Documentation/question1.JPG)
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-2/Documentation/model_accuracy.png)
 
@@ -39,7 +39,7 @@ In this lesson, we are going to have an introduction to Deep Learning programmin
 
 ## 2. Plot one of the images in the test data, and then do inferencing to check what is the prediction of the model on that single image in the test data
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-2/Documentation/question2.jpg)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-2/Documentation/question2.JPG)
 
 
 ## 3. We had used 2 hidden layers and Relu activation. Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens
