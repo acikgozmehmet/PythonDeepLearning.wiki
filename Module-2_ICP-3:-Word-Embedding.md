@@ -32,8 +32,10 @@ Word and phrase embeddings, when used as the underlying input representation, ha
 
  Please find below the 3 corrections done in the code. 
  input_dim: is the max review length, in this case it is 2470
- We have to define 3 neurons ( there are 3 target types- neg, pos, unsup) in the output layer with "softmax" activation. The softmax is used for 
- classifications with more than 3 classes, namely it is used for multi-class classification.
+
+ We have to define 3 neurons ( there are 3 target types- neg, pos, unsup) in the output layer with "softmax" activation. 
+
+The "softmax" is used for classifications with more than 3 classes, namely it is used for multi-class classification.
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/Task1.png)
 
