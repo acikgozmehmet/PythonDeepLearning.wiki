@@ -41,42 +41,44 @@ Word and phrase embeddings, when used as the underlying input representation, ha
 
   [Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/SourceCode/Task2.ipynb)
 
+  By adding embedding layer to the model, the accuracy of the model will increase. However, it requires a lot of computing power to do the iterations. With my limited computed power, I could only run 3 epocs. 
+
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/Task2.JPG)
 
 
 ## BONUS QUESTIONS
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/model_accuracy.PNG)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/model_accuracy.png)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/model_loss.PNG)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/model_loss.png)
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/Task2_bonus2.JPG)
 
 
 
 
-## 3. We had used 2 hidden layers and Relu activation. Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens
+## 3. Apply the code on 20_newsgroup data set we worked in the previous classes
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-2/Documentation/model2.png)
+  [Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/SourceCode/Task3.ipynb)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-2/Documentation/question3.JPG)
 
-  **When we add some more hidden layers, we see that the accuracy seems to increase.**
+ ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/Task3.JPG)
 
-## 4. Run the same code without scaling the images, how the accuracy changes?
-
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-2/Documentation/question4.JPG)
-
-  When we run the same code without scaling the data (without normalizing the data), it takes relatively longer time for learning and convergence. 
-  So we can say that normalizing the data generally speeds up learning and leads to faster convergence. There is a decrease in the accuracy as well.
 
 # References
+* https://deeplearning4j.org/word2vec.html 
 
-* https://www.youtube.com/watch?v=aircAruvnKk&t=866s
+* https://towardsdatascience.com/tagged/word2vec 
 
-* https://medium.com/@14prakash/back-propagation-is-very-simple-who-made-it-complicated-97b794c97e5c
+* https://medium.com/@Aj.Cheng/word2vec-3b2cc79d674 
 
-* https://www.youtube.com/watch?v=aircAruvnKk
+* https://medium.com/tag/word2vec 
 
-* https://en.wikipedia.org/wiki/Artificial_neural_network#:~:text=An%20artificial%20neural%20network%20is,to%20the%20input%20of%20another.
+* https://www.analyticsvidhya.com/blog/2017/06/word-embeddings-count-word2veec/ 
+
+* http://mccormickml.com/2016/04/19/word2vec-tutorial-the-skip-gram-model/ 
+
+* https://becominghuman.ai/how-does-word2vecs-skip-gram-work-f92e0525def4
+
+* https://machinelearningmastery.com/prepare-text-data-deep-learning-keras/ 
