@@ -43,7 +43,7 @@ Word and phrase embeddings, when used as the underlying input representation, ha
   [Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/SourceCode/Task2.ipynb)
 
 
-  By adding embedding layer to the model, the accuracy of the model will increase. However, it requires a lot of computing power to do the iterations. With my limited computed power, I could only run 3 epocs. 
+  By adding embedding layer to the model, the accuracy of the model increases. However, it requires a lot of computing power to do the iterations. With my limited computed power, I could only run 3 epocs. 
 
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/Task2.JPG)
