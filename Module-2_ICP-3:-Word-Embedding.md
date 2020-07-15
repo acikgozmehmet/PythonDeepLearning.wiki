@@ -26,15 +26,34 @@ Word and phrase embeddings, when used as the underlying input representation, ha
 
 ## 1. In the code provided there are three mistake which stop the code to get run successfully; find those mistakes and explain why they need to be corrected to be able to get the code run
 
+
 [Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/SourceCode/Task1.ipynb)
 
+ Please find below the 3 corrections done in the code. 
+ input_dim: is the max review length, in this case it is 2470
+ We have to define 3 neurons ( there are 3 target types- neg, pos, unsup) in the output layer with "softmax" activation. The softmax is used for 
+ classifications with more than 3 classes, namely it is used for multi-class classification.
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-2/Documentation/Task1.png)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/Task1.png)
 
 
-## 2. Plot one of the images in the test data, and then do inferencing to check what is the prediction of the model on that single image in the test data
+## 2. Add embedding layer to the model, did you experience any improvement?
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-2/Documentation/question2.JPG)
+  [Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/SourceCode/Task2.ipynb)
+
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/Task2.JPG)
+
+
+## BONUS QUESTIONS
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/model_accuracy.PNG)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/model_loss.PNG)
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/Task2_bonus2.JPG)
+
+
 
 
 ## 3. We had used 2 hidden layers and Relu activation. Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens
