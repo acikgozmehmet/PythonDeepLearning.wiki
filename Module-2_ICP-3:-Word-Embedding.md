@@ -29,6 +29,7 @@ Word and phrase embeddings, when used as the underlying input representation, ha
 
 [Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/SourceCode/Task1.ipynb)
 
+
  Please find below the 3 corrections done in the code. 
  input_dim: is the max review length, in this case it is 2470
  We have to define 3 neurons ( there are 3 target types- neg, pos, unsup) in the output layer with "softmax" activation. The softmax is used for 
@@ -41,13 +42,14 @@ Word and phrase embeddings, when used as the underlying input representation, ha
 
   [Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/SourceCode/Task2.ipynb)
 
+
   By adding embedding layer to the model, the accuracy of the model will increase. However, it requires a lot of computing power to do the iterations. With my limited computed power, I could only run 3 epocs. 
 
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/Task2.JPG)
 
 
-## BONUS QUESTIONS
+## Bonus Questions
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/model_accuracy.png)
 
@@ -56,11 +58,11 @@ Word and phrase embeddings, when used as the underlying input representation, ha
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/Task2_bonus2.JPG)
 
 
-
-
 ## 3. Apply the code on 20_newsgroup data set we worked in the previous classes
 
+
   [Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/SourceCode/Task3.ipynb)
+
 
 
  ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/Task3.JPG)
