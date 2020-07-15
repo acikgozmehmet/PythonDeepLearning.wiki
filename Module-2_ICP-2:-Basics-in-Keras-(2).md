@@ -23,7 +23,7 @@ In this lesson, we are going to have an introduction to Deep Learning programmin
 
 # In Class Programming
 
-[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-1/SourceCode/Task1.py)
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-2/SourceCode/Task1.py)
 
 
 ## 1. Using the history object in the source code, plot the loss and accuracy for both training data and validation data. 
