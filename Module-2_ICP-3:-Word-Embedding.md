@@ -86,3 +86,5 @@ The "softmax" is used for classifications with more than 3 classes, namely it is
 * https://becominghuman.ai/how-does-word2vecs-skip-gram-work-f92e0525def4
 
 * https://machinelearningmastery.com/prepare-text-data-deep-learning-keras/ 
+
+* https://en.wikipedia.org/wiki/Word_embedding
