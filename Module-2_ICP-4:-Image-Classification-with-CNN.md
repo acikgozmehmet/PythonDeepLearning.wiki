@@ -27,7 +27,7 @@ CNNs use relatively little pre-processing compared to other image classification
 
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/model_1.JPG)
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/model_2.PNG)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/model_2.png)
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/model_3.JPG)
 
   **Did the performance change?**
