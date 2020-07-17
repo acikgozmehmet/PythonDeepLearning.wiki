@@ -1,89 +1,79 @@
 # Module 2_ICP 4: Image Classification with CNN
 # Objectives:
-The following topics are covered.
+  We are going to discuss Image classification with CNN.
 
-1. Overfitting 
-2. Dropout
-3. Data augmentation
-4. Callbacks
-5. Cost/Loss Functions
-6. Word Embeddings (representation of text data)
+In deep learning, a convolutional neural network (CNN, or ConvNet) is a class of deep neural networks, most commonly applied to analyzing visual imagery. They are also known as shift invariant or space invariant artificial neural networks (SIANN), based on their shared-weights architecture and translation invariance characteristics. They have applications in image and video recognition, recommender systems,[4] image classification, medical image analysis, natural language processing, and financial time series.
+
+CNNs are regularized versions of multilayer perceptrons. Multilayer perceptrons usually mean fully connected networks, that is, each neuron in one layer is connected to all neurons in the next layer. The "fully-connectedness" of these networks makes them prone to overfitting data. Typical ways of regularization include adding some form of magnitude measurement of weights to the loss function. CNNs take a different approach towards regularization: they take advantage of the hierarchical pattern in data and assemble more complex patterns using smaller and simpler patterns. Therefore, on the scale of connectedness and complexity, CNNs are on the lower extreme.
+
+Convolutional networks were inspired by biological processes in that the connectivity pattern between neurons resembles the organization of the animal visual cortex. Individual cortical neurons respond to stimuli only in a restricted region of the visual field known as the receptive field. The receptive fields of different neurons partially overlap such that they cover the entire visual field.
+
+CNNs use relatively little pre-processing compared to other image classification algorithms. This means that the network learns the filters that in traditional algorithms were hand-engineered. This independence from prior knowledge and human effort in feature design is a major advantage.
 
 # Overview
-#### Why do we use word embeddings in NLP ?
+* Quick Review of Previous Topics and NNs 
+* Convolutional Neural Networks (CNN)
+* Hyperparameters of CNN
+* Image classification with CNN
 
-Natural language processing (NLP) is a sub-field of machine learning (ML). Dealing with text data is problematic, since our computers, scripts and machine learning models can’t read and understand text in any human sense
-
-Word embedding is the collective name for a set of language modeling and feature learning techniques in natural language processing (NLP) where words or phrases from the vocabulary are mapped to vectors of real numbers. Conceptually it involves a mathematical embedding from a space with many dimensions per word to a continuous vector space with a much lower dimension.
-
-Methods to generate this mapping include neural networks, dimensionality reduction on the word co-occurrence matrix, probabilistic models,explainable knowledge base method, and explicit representation in terms of the context in which words appear.
-
-Word and phrase embeddings, when used as the underlying input representation, have been shown to boost the performance in NLP tasks such as syntactic parsing and sentiment analysis.
 
 # In Class Programming
 
 
-## 1. In the code provided there are three mistake which stop the code to get run successfully; find those mistakes and explain why they need to be corrected to be able to get the code run
+## 1. Follow the instruction below and then report how the performance changed.(apply all at once)
 
 
-[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/SourceCode/Task1.ipynb)
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/SourceCode/Task1.ipynb)
 
 
- Please find below the 3 corrections done in the code. 
- input_dim: is the max review length, in this case it is 2470
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/model_1.JPG)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/model_2.PNG)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/model_3.JPG)
 
- We have to define 3 neurons ( there are 3 target types- neg, pos, unsup) in the output layer with "softmax" activation. 
+  **Did the performance change?**
 
-The "softmax" is used for classifications with more than 3 classes, namely it is used for multi-class classification.
+    The performance in computing takes more time than a simpler model. However, the accuracy of the model has increased to 
+62.40 %.
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/Task1.png)
+## 2. Predict the first 4 image of the test data. Then, print the actual label for those 4 images (label means the probability associated with them) to check if the model predicted correctly or not
 
+  ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/q2.JPG)
 
-## 2. Add embedding layer to the model, did you experience any improvement?
-
-  [Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/SourceCode/Task2.ipynb)
-
-
-  By adding embedding layer to the model, the accuracy of the model increases. However, it requires a lot of computing power to do the iterations. With my limited computed power, I could only run 3 epocs. 
+## 3. Visualize Loss and Accuracy using the history object
 
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/Task2.JPG)
+  ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/q3_model_accuracy.png)
+
+  ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/q3_model_loss.png)
 
 
-## Bonus Questions
+## Bonus Question: Program the question 2 using the saved model (.h5 model)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/model_accuracy.png)
+  ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/bonus_1.JPG)
+  
+  ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/bonus_2.JPG)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/model_loss.png)
-
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/Task2_bonus2.JPG)
-
-
-## 3. Apply the code on 20_newsgroup data set we worked in the previous classes
-
-
-  [Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/SourceCode/Task3.ipynb)
-
-
-
- ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-3/Documentation/Task3.JPG)
 
 
 # References
-* https://deeplearning4j.org/word2vec.html 
+* https://becominghuman.ai/back-propagation-in-convolutional-neural-networks-intuition-and-code-714ef1c38199
 
-* https://towardsdatascience.com/tagged/word2vec 
+* http://www.wildml.com/2015/12/implementing-a-cnn-for-text-classification-in-tensorflow/
 
-* https://medium.com/@Aj.Cheng/word2vec-3b2cc79d674 
+* https://towardsdatascience.com/a-walkthrough-of-convolutional-neural-network-7f474f91d7bd
 
-* https://medium.com/tag/word2vec 
+* http://cs231n.github.io/convolutional-networks/
 
-* https://www.analyticsvidhya.com/blog/2017/06/word-embeddings-count-word2veec/ 
+* https://www.youtube.com/watch?v=AgkfIQ4IGaM
 
-* http://mccormickml.com/2016/04/19/word2vec-tutorial-the-skip-gram-model/ 
+* https://adeshpande3.github.io/adeshpande3.github.io/A-Beginner's-Guide-To-Understanding-Convolutional-Neural-Networks/
 
-* https://becominghuman.ai/how-does-word2vecs-skip-gram-work-f92e0525def4
+* https://www.youtube.com/watch?v=YRhxdVk_sIs
 
-* https://machinelearningmastery.com/prepare-text-data-deep-learning-keras/ 
+* https://www.youtube.com/watch?v=FmpDIaiMIeA&t=748s
 
-* https://en.wikipedia.org/wiki/Word_embedding
+* https://medium.com/@2017csm1006/forward-and-backpropagation-in-convolutional-neural-network-4dfa96d7b37e
+
+* https://brohrer.github.io/how_convolutional_neural_networks_work.html
+
+* https://en.wikipedia.org/wiki/Convolutional_neural_network
