@@ -32,8 +32,7 @@ CNNs use relatively little pre-processing compared to other image classification
 
   **Did the performance change?**
 
-    The performance in computing takes more time than a simpler model. However, the accuracy of the model has increased to 
-62.40 %.
+The performance in computing takes more time than a simpler model. However, the accuracy of the model has increased to 62.40 %.
 
 ## 2. Predict the first 4 image of the test data. Then, print the actual label for those 4 images (label means the probability associated with them) to check if the model predicted correctly or not
 
