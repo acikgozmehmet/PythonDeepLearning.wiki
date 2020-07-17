@@ -46,7 +46,8 @@ The performance in computing takes more time than a simpler model. However, the 
   ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/q3_model_loss.png)
 
 
-## Bonus Question: Program the question 2 using the saved model (.h5 model)
+## Bonus Question: 
+## Program the question 2 using the saved model (.h5 model)
 
   ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/bonus_1.JPG)
   
