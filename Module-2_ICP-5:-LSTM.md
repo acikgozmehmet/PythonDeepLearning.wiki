@@ -19,39 +19,31 @@ Both finite impulse and infinite impulse recurrent networks can have additional 
 # In Class Programming
 
 
-## 1. Follow the instruction below and then report how the performance changed.(apply all at once)
+## 1. Save the model and use the saved model to predict on new text data (ex, “A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump”)
+
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-5/SourceCode/Task1.ipynb)
 
 
-[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/SourceCode/Task1.ipynb)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-5/Documentation/question1.JPG)
 
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/model_1.JPG)
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/model_2.png)
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/model_3.JPG)
-
-  **Did the performance change?**
-
-The performance in computing takes more time than a simpler model. However, the accuracy of the model has increased to 62.40 %.
-
-## 2. Predict the first 4 image of the test data. Then, print the actual label for those 4 images (label means the probability associated with them) to check if the model predicted correctly or not
-
-  ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/q2.JPG)
-
-## 3. Visualize Loss and Accuracy using the history object
 
 
-  ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/q3_model_accuracy.png)
+## 2. Apply GridSearchCV on the source code provided in the class
 
-  ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/q3_model_loss.png)
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-5/SourceCode/Task2.ipynb)
 
 
-## Bonus Question: 
-## Program the question 2 using the saved model (.h5 model)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-5/Documentation/question2.JPG)
 
-  ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/bonus_1.JPG)
-  
-  ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-4/Documentation/bonus_2.JPG)
 
+## 3. Apply the code on spam data set available in the source code (text classification on the spam.csv data set)
+
+
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-5/SourceCode/Task3.ipynb)
+
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-5/Documentation/question3.JPG)
 
 
 # References
