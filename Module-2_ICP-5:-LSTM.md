@@ -47,24 +47,22 @@ Both finite impulse and infinite impulse recurrent networks can have additional 
 
 
 # References
-* https://becominghuman.ai/back-propagation-in-convolutional-neural-networks-intuition-and-code-714ef1c38199
+* https://stats.stackexchange.com/questions/181/how-to-choose-the-number-of-hidden-layers-and-nodes-in-a-feedforward-neural-netw
 
-* http://www.wildml.com/2015/12/implementing-a-cnn-for-text-classification-in-tensorflow/
+* https://stackoverflow.com/questions/47788799/grid-search-the-number-of-hidden-layers-with-keras
 
-* https://towardsdatascience.com/a-walkthrough-of-convolutional-neural-network-7f474f91d7bd
+* https://medium.com/@erikhallstrm/hello-world-rnn-83cd7105b767 
 
-* http://cs231n.github.io/convolutional-networks/
+* https://towardsdatascience.com/exploring-activation-functions-for-neural-networks-73498da59b02 
 
-* https://www.youtube.com/watch?v=AgkfIQ4IGaM
+* https://medium.com/lingvo-masino/introduction-to-recurrent-neural-network-d77a3fe2c56c 
 
-* https://adeshpande3.github.io/adeshpande3.github.io/A-Beginner's-Guide-To-Understanding-Convolutional-Neural-Networks/
+* http://colah.github.io/posts/2015-08-Understanding-LSTMs/ 
 
-* https://www.youtube.com/watch?v=YRhxdVk_sIs
+* https://www.slideshare.net/ashraybhandare/deep-learning-cnn-and-rnn?qid=0f39b4da-a290-4e9e-9d31-ed21816598e3&v=&b=&from_search=27 
 
-* https://www.youtube.com/watch?v=FmpDIaiMIeA&t=748s
+* https://machinelearningmastery.com/truncated-backpropagation-through-time-in-keras/
 
-* https://medium.com/@2017csm1006/forward-and-backpropagation-in-convolutional-neural-network-4dfa96d7b37e
+* https://medium.com/explore-artificial-intelligence/an-introduction-to-recurrent-neural-networks-72c97bf0912
 
-* https://brohrer.github.io/how_convolutional_neural_networks_work.html
-
-* https://en.wikipedia.org/wiki/Convolutional_neural_network
+* https://medium.com/datadriveninvestor/how-do-lstm-networks-solve-the-problem-of-vanishing-gradients-a6784971a577
