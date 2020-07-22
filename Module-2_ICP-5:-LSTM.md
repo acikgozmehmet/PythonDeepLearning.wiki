@@ -1,4 +1,4 @@
-# Module 2_ICP 4: LSTM
+# Module 2_ICP 5: LSTM
 
 # Objectives:
   We are going to discuss types of ANNs and Recurrent Neural Network.
