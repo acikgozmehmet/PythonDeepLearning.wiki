@@ -20,7 +20,7 @@ An autoencoder is a type of artificial neural network used to learn efficient da
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-6/Documentation/question2_1.JPG)
 
-** Bonus**
+**Bonus**
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-6/Documentation/question2_2.JPG)
 
