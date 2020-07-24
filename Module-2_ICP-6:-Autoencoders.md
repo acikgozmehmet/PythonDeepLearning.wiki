@@ -16,27 +16,32 @@ An autoencoder is a type of artificial neural network used to learn efficient da
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-6/Documentation/question1.JPG)
 
 
-
-
 ## 2. Do the prediction on the test data and then visualize one of the reconstructed version of that test data. Also, visualize the same test data before reconstruction using Matplotlib
 
-[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-6/SourceCode/Task2.ipynb)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-6/Documentation/question2_1.JPG)
 
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-6/Documentation/question2_2.JPG)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-6/Documentation/question2.JPG)
+### Plot loss and accuracy using the history object
+
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-6/Documentation/question2_3.JPG)
 
 
 ## 3.Repeat the question 2 on the denoisening autoencoder
 
+[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-6/SourceCode/Task2.ipynb)
 
-[Click here to get the source code](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-6/SourceCode/Task3.ipynb)
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-6/Documentation/question3_1.JPG)
 
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-6/Documentation/question3_2.JPG)
 
-![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-6/Documentation/question3.JPG)
+### Plot loss and accuracy using the history object
 
+![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-6/Documentation/question3_3.JPG)
 
 ## 4. Plot loss and accuracy using the history object
-
+   
+ This question is done separately for Question 2 and Question 3. Please check out them for details. 
 
 # References
 * http://www.wildml.com/2015/12/implementing-a-cnn-for-text-classification-in-tensorflow/
