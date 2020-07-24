@@ -20,6 +20,8 @@ An autoencoder is a type of artificial neural network used to learn efficient da
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-6/Documentation/question2_1.JPG)
 
+** Bonus**
+
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-6/Documentation/question2_2.JPG)
 
 ### Plot loss and accuracy using the history object
@@ -33,6 +35,7 @@ An autoencoder is a type of artificial neural network used to learn efficient da
 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-6/Documentation/question3_1.JPG)
 
+**Bonus** 
 ![](https://github.com/acikgozmehmet/PythonDeepLearning/blob/master/Module-2_ICP-6/Documentation/question3_2.JPG)
 
 ### Plot loss and accuracy using the history object
@@ -44,7 +47,7 @@ An autoencoder is a type of artificial neural network used to learn efficient da
  This question is done separately for Question 2 and Question 3. Please check out them for details. 
 
 ## Bonus question : Visualize the compressed version of the input data in the middle layer
-   This is done in Question 2 and 3.
+   This is already done in Question 2 and 3.
 
 
 # References
