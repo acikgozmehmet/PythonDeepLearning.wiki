@@ -43,6 +43,10 @@ An autoencoder is a type of artificial neural network used to learn efficient da
    
  This question is done separately for Question 2 and Question 3. Please check out them for details. 
 
+## Bonus question : Visualize the compressed version of the input data in the middle layer
+   This is done in Question 2 and 3.
+
+
 # References
 * http://www.wildml.com/2015/12/implementing-a-cnn-for-text-classification-in-tensorflow/
 
