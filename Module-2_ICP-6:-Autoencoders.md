@@ -1,4 +1,4 @@
-# Module 2_ICP 5: Autoencoders
+# Module 2_ICP 6: Autoencoders
 
 # Objectives:
   We are going to discuss types and applications of Autoencoder.
