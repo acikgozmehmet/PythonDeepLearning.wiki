@@ -8,3 +8,8 @@ Note: Part 1 (Week 1 – 8): Teaches programming skills useful to engineers and 
 
 Note: Part 1 (Week 1 – 8): Python: There are no prerequisites for prior experience with computing tools required to perform projects. 
 
+[Module 1 ICP-1:Basics-of-Python](https://github.com/acikgozmehmet/PythonDeepLearning/wiki/Module-1-ICP-1:-Basics-of-Python)
+[Module 1 ICP-1:]()
+[Module 1 ICP-1:]()
+[Module 1 ICP-1:]()
+[Module 1 ICP-1:]()
